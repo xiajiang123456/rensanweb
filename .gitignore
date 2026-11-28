@@ -1,0 +1,15 @@
+# 构建产物与依赖
+.tools/
+**/node_modules/
+**/dist/
+**/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
